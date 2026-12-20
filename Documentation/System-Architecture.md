@@ -43,7 +43,7 @@ The concept is demonstrated through two independent software implementations:
 
 The two software simulations are implemented. The ESP32 controller, ambulance transmitter, wireless receiver and LCD are proposed hardware components that have not yet been physically integrated.
 
-## 5. Architecture Diagram
+## 5. Workflow Diagram
 
 ![Workflow diagram](../architecture%20diagram.jpeg)
 
