@@ -60,12 +60,24 @@ A Python Tkinter-based animated simulation featuring live ambulance movement, ET
 
 ```text
 TENSIPULSE-2.0/
+│
 ├── Manual-Control/
 │   ├── app.py
 │   └── README.md
+│
 ├── Automatic-Simulation/
 │   ├── app.py
 │   └── README.md
+│
+├── Documentation/
+│   ├── System-Architecture.md
+│   ├── Working-Principle.md
+│   ├── Priority-Algorithm.md
+│   └── Limitations-and-Future-Scope.md
+│
+├── architecture diagram.jpeg
+│
+├── TENSIPULSE IDEA SUBMISSION.pdf
 ├── README.md
 └── .gitignore
 ```
