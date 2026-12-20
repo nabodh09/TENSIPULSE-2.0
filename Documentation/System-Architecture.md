@@ -45,7 +45,7 @@ The two software simulations are implemented. The ESP32 controller, ambulance tr
 
 ## 5. Architecture Diagram
 
-![Workflow diagram](../architecture diagram.jpeg)
+![Workflow diagram](../architecture%20diagram.jpeg)
 
 ---
 
