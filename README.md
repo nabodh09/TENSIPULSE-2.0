@@ -63,11 +63,17 @@ TENSIPULSE-2.0/
 │
 ├── Manual-Control/
 │   ├── app.py
-│   └── README.md
+│   ├── README.md
+│   └── requirements.txt
 │
 ├── Automatic-Simulation/
 │   ├── app.py
 │   └── README.md
+│
+├── DEMO VIDEO/
+│   ├── Automatic Simulation Demo Video
+│   ├── Manual Simulation Demo Video
+│   └── Demo Video Instruction
 │
 ├── Documentation/
 │   ├── System-Architecture.md
