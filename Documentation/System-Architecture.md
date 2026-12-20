@@ -45,7 +45,7 @@ The two software simulations are implemented. The ESP32 controller, ambulance tr
 
 ## 5. Architecture Diagram
 
-Refer to the Proposed System Architecture diagram in the project idea file.
+![Alt text description](../architecture diagram.jpeg)
 
 ---
 
