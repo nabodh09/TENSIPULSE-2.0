@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional, Tuple
 
 # ---------------------------------------------------------------------------
-# TransiPulse V2X - Single 4-Way Intersection Green Corridor Simulator
+# TENSIPULSE 2.0: V2X 4-WAY INTERSECTION PRIORITY SIMULATOR
 # No external image dependencies required (pure Tkinter Canvas).
 # ---------------------------------------------------------------------------
 
@@ -156,7 +156,7 @@ def build_ambulance(amb_id: str, arm: str, criticality: str, speed_kmh: float, c
 
 def setup_simulation_inputs() -> Tuple[List[Ambulance], Dict[str, str]]:
     print("=" * 64)
-    print("   TRANSI_PULSE: V2X 4-WAY INTERSECTION PRIORITY SIMULATOR")
+    print("   TENSI_PULSE: V2X 4-WAY INTERSECTION PRIORITY SIMULATOR")
     print("=" * 64)
     print("Presets: [Press Enter] Interactive | 'demo' | 'close' | 'single'")
     mode = input("Select mode: ").strip().lower()
@@ -241,10 +241,10 @@ def setup_simulation_inputs() -> Tuple[List[Ambulance], Dict[str, str]]:
     return ambs, default_cong
 
 
-class TransiPulse4WaySim:
+class TensiPulse4WaySim:
     def __init__(self, root: tk.Tk, ambulances: list, arm_congestion: dict):
         self.root = root
-        self.root.title("TransiPulse V2X - 4-Way Intersection Green Corridor Simulator")
+        self.root.title("TensiPulse V2X - 4-Way Intersection Green Corridor Simulator")
         self.root.protocol("WM_DELETE_WINDOW", self._on_close)
 
         self.canvas = tk.Canvas(root, width=CANVAS_W, height=CANVAS_H, bg="#1e2a20", highlightthickness=0)
@@ -254,7 +254,7 @@ class TransiPulse4WaySim:
         right_panel.pack(side=tk.RIGHT, fill=tk.BOTH, expand=True)
 
         tk.Label(
-            right_panel, text="TRANSI_PULSE LIVE ARBITRATION",
+            right_panel, text="TENSI_PULSE LIVE ARBITRATION",
             bg="#0f172a", fg="#38bdf8", font=("Helvetica", 10, "bold"), pady=8
         ).pack(fill=tk.X)
 
@@ -601,9 +601,9 @@ class TransiPulse4WaySim:
 
     def _on_close(self) -> None:
         os.makedirs("logs", exist_ok=True)
-        with open("logs/transipulse_4way_events.json", "w", encoding="utf-8") as f:
+        with open("logs/tensipulse_4way_events.json", "w", encoding="utf-8") as f:
             json.dump(self.events, f, indent=2)
-        with open("logs/transipulse_4way_events.csv", "w", newline="", encoding="utf-8") as f:
+        with open("logs/tensipulse_4way_events.csv", "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=["time_sec", "event"])
             w.writeheader()
             w.writerows(self.events)
@@ -613,5 +613,5 @@ class TransiPulse4WaySim:
 if __name__ == "__main__":
     ambs, cong = setup_simulation_inputs()
     root = tk.Tk()
-    TransiPulse4WaySim(root, ambs, cong)
+    TensiPulse4WaySim(root, ambs, cong)
     root.mainloop()
